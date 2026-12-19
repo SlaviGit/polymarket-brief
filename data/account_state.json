@@ -1,6 +1,6 @@
 {
  "wallet": "0x0fd4d56894d6e81cb9b8348c772c5eaa4dd2e72f",
- "fetched_at_utc": "2026-12-19T14:53:36Z",
+ "fetched_at_utc": "2026-12-19T19:07:32Z",
  "errors": [
   {
    "source": "positions",
@@ -8,7 +8,7 @@
   },
   {
    "source": "closed_positions",
-   "error": "HTTP 410"
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "source": "value",
